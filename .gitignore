@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-electron/
+release/
+data/
+*.sqlite
+*.sqlite.tmp
+.master.key
+.env
+.env.local
+.DS_Store
+*.log
